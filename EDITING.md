@@ -32,8 +32,8 @@ Put photos in the `images/` folder with exactly these names. JPG, roughly 2000px
 | hero-2-side.jpg | Hero, right, top | Any (cropped to fit) |
 | hero-3-square.jpg | Hero, right, bottom | Any (cropped to fit) |
 | case-peak-design.jpg | Track record section | Portrait |
-| about-luke.jpg | Meet the partners section, Luke | Portrait |
-| partner-eanna.jpg | Meet the partners section, Éanna | Portrait |
+| about-luke.jpg | About us section, Luke | Portrait |
+| partner-eanna.jpg | About us section, Éanna | Portrait |
 | case-eanna.jpg | Track record, Éanna's case study | Portrait |
 | share.jpg | Preview image when the link is shared | 1200 x 630 |
 
