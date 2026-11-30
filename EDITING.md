@@ -33,8 +33,8 @@ Put photos in the `images/` folder with exactly these names. JPG, roughly 2000px
 | hero-3-square.jpg | Hero, right, bottom | Any (cropped to fit) |
 | case-peak-design.jpg | Track record section | Portrait |
 | about-luke.jpg | Who we are section, Luke | Portrait |
-| partner-ana.jpg | Who we are section, Ana | Portrait |
-| case-ana.jpg | Track record, Ana's case study | Portrait |
+| partner-eanna.jpg | Who we are section, Eanna | Portrait |
+| case-eanna.jpg | Track record, Eanna's case study | Portrait |
 | share.jpg | Preview image when the link is shared | 1200 x 630 |
 
 Brand photos (Peak Design, Vallerret and so on) need the brand's permission before going live.
