@@ -83,9 +83,10 @@ figure{margin:0}
 /* Brands strip */
 .brands{padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .brands .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
-.brands ul{display:flex;flex-wrap:wrap;align-items:center;gap:48px;list-style:none;margin:0;padding:0;font:500 18px/1 var(--sans);color:#BDB9B0}
+.brands ul{display:flex;flex-wrap:wrap;align-items:center;gap:36px;list-style:none;margin:0;padding:0;font:500 18px/1 var(--sans);color:#BDB9B0}
 /* Logos are shown white on black automatically, whatever colour the file is */
 .brands .wordmark{display:block;font:700 34px/1 var(--sans);letter-spacing:.04em;color:#fff;opacity:.92}
+.brands .brand-text{font:500 28px/1 var(--sans);letter-spacing:.02em;color:#fff;opacity:.92}
 .brands img{display:block;height:30px;width:auto;max-width:150px;object-fit:contain;filter:brightness(0) invert(1);opacity:.92}
 
 /* Sections */
@@ -167,6 +168,7 @@ figure{margin:0}
   .brands img[alt="Peak Design"]{max-height:42px}
   .brands img[alt="Vallerret"]{width:120px;max-width:120px}
   .brands .wordmark{font-size:30px}
+  .brands .brand-text{font-size:26px}
   .stats{gap:16px;flex-wrap:nowrap;justify-content:space-between;margin-top:36px}
   .stat-value{font-size:28px}
   .stat-label{font-size:12px}
@@ -224,16 +226,16 @@ figure{margin:0}
     <!-- LOGOS: put each brand's logo file in /images/logos with the name below (SVG or PNG with a transparent background).
          Until a file is there, the brand name shows as text instead. -->
     <ul>
+      <!-- Luke's and Éanna's brands alternate. Sony and Leica: add back once Luke's role there is confirmed.
+           Logos go in /images/logos with these names. Until a file is there, the name shows as text. -->
       <li><img src="images/logos/peak-design.svg" alt="Peak Design" style="height:54px" onerror="this.replaceWith(this.alt)"></li>
-      <li><img src="images/logos/vallerret.svg" alt="Vallerret" style="height:30px" onerror="this.replaceWith(this.alt)"></li>
-      <li><span class="wordmark" aria-label="VIO">VIO</span></li>
-      <li><img src="images/logos/oshun.svg" alt="Oshun" style="height:17px" onerror="this.replaceWith(this.alt)"></li>
-      <!-- Sony and Leica: add back once Luke's role there is confirmed -->
-      <!-- Éanna's brands: logos go in /images/logos with these names. Until then the name shows as text. -->
       <li><img src="images/logos/orlebar-brown.png" alt="Orlebar Brown" style="height:40px" onerror="this.replaceWith(this.alt)"></li>
+      <li><img src="images/logos/vallerret.svg" alt="Vallerret" style="height:30px" onerror="this.replaceWith(this.alt)"></li>
       <li><img src="images/logos/hugo-boss.png" alt="Hugo Boss" style="height:40px" onerror="this.replaceWith(this.alt)"></li>
+      <li><span class="wordmark" aria-label="VIO">VIO</span></li>
       <li><img src="images/logos/dkny.png" alt="DKNY" style="height:26px" onerror="this.replaceWith(this.alt)"></li>
-      <li><img src="images/logos/waterford.svg" alt="Waterford" style="height:24px" onerror="this.replaceWith(this.alt)"></li>
+      <li><img src="images/logos/oshun.svg" alt="Oshun" style="height:17px" onerror="this.replaceWith(this.alt)"></li>
+      <li class="brand-text"><img src="images/logos/waterford.svg" alt="Waterford" style="height:34px" onerror="this.replaceWith(this.alt)"></li>
     </ul>
   </div>
 </section>
