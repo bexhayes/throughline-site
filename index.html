@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Throughline | Luke Roberts, commercial advisory</title>
-<meta name="description" content="Luke Roberts helps consumer brands in photography, travel and lifestyle get from launch to shelf: the right partners, clean distribution and growth across North America and international markets.">
-<meta property="og:title" content="Throughline | Luke Roberts, commercial advisory">
+<title>Throughline Advisory | Commercial advisory for premium brands</title>
+<meta name="description" content="Throughline Advisory helps premium consumer brands in photography, travel, lifestyle, fashion and luxury get from launch to shelf: the right partners, clean distribution and growth across North America and international markets.">
+<meta property="og:title" content="Throughline Advisory | Commercial advisory for premium brands">
 <meta property="og:description" content="Getting consumer brands from launch to shelf, in the markets that matter.">
 <meta property="og:image" content="images/share.jpg">
 <meta property="og:type" content="website">
@@ -83,9 +83,10 @@ figure{margin:0}
 /* Brands strip */
 .brands{padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .brands .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
-.brands ul{display:flex;flex-wrap:wrap;align-items:center;gap:48px;list-style:none;margin:0;padding:0;font:500 18px/1 var(--sans);color:#BDB9B0}
+.brands ul{display:flex;flex-wrap:wrap;align-items:center;gap:36px;list-style:none;margin:0;padding:0;font:500 18px/1 var(--sans);color:#BDB9B0}
 /* Logos are shown white on black automatically, whatever colour the file is */
 .brands .wordmark{display:block;font:700 34px/1 var(--sans);letter-spacing:.04em;color:#fff;opacity:.92}
+.brands .brand-text{font:500 28px/1 var(--sans);letter-spacing:.02em;color:#fff;opacity:.92}
 .brands img{display:block;height:30px;width:auto;max-width:150px;object-fit:contain;filter:brightness(0) invert(1);opacity:.92}
 
 /* Sections */
@@ -111,6 +112,16 @@ figure{margin:0}
 .quote footer{margin-top:auto;font:400 14px/1.5 var(--mono);color:var(--muted)}
 .quote footer strong{display:block;font-weight:400;color:var(--paper)}
 .card h3{font:500 21px/1.25 var(--head);letter-spacing:-.02em;margin:0 0 16px}
+
+/* Partners and case studies */
+.partners{margin-top:64px}
+.portrait{aspect-ratio:4/5}
+.portrait img{position:absolute;inset:0}
+.partner h3{font:500 24px/1.2 var(--head);letter-spacing:-.02em;margin:28px 0 8px}
+.partner .role{font:400 14px/1.4 var(--mono);color:var(--accent);margin:0 0 16px}
+.partner .link{display:inline-block;margin-top:16px;font:400 14px/1 var(--mono);color:var(--muted)}
+.case + .case{margin-top:112px;padding-top:112px;border-top:1px solid var(--line)}
+.case h3.h2{font-size:clamp(24px,2.6vw,34px)}
 
 /* Contact form */
 .form{display:flex;flex-direction:column;gap:20px}
@@ -157,11 +168,13 @@ figure{margin:0}
   .brands img[alt="Peak Design"]{max-height:42px}
   .brands img[alt="Vallerret"]{width:120px;max-width:120px}
   .brands .wordmark{font-size:30px}
+  .brands .brand-text{font-size:26px}
   .stats{gap:16px;flex-wrap:nowrap;justify-content:space-between;margin-top:36px}
   .stat-value{font-size:28px}
   .stat-label{font-size:12px}
   .section .img[style*="height"]{height:340px !important}
-  #about .img[style*="height"]{height:420px !important}
+  .partners .portrait{aspect-ratio:1/1}
+  .case + .case{margin-top:72px;padding-top:72px}
   #contact .body a.mono{display:block;margin-top:6px}
   .form button[type="submit"]{align-self:stretch !important}
 }
@@ -175,9 +188,9 @@ figure{margin:0}
     <a href="#top" class="logo" aria-label="Throughline, home">Throughline<svg class="string" aria-hidden="true" viewBox="0 0 1000 60" preserveAspectRatio="none"><path fill="none" stroke="#8FA060" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-linecap="square" d="M0,30 Q500,30 1000,30"><animate attributeName="d" begin="0.4s" dur="0.9s" fill="freeze" calcMode="spline" keyTimes="0;0.0833;0.1667;0.2500;0.3333;0.4167;0.5000;0.5833;0.6667;0.7500;0.8333;0.9167;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1" values="M0,30 Q500,54 1000,30;M0,30 Q500,9 1000,30;M0,30 Q500,48 1000,30;M0,30 Q500,15 1000,30;M0,30 Q500,42 1000,30;M0,30 Q500,20 1000,30;M0,30 Q500,38 1000,30;M0,30 Q500,24 1000,30;M0,30 Q500,34 1000,30;M0,30 Q500,27 1000,30;M0,30 Q500,32 1000,30;M0,30 Q500,29 1000,30;M0,30 Q500,30 1000,30"/></path></svg><svg aria-hidden="true" width="8" height="10" viewBox="0 0 8 10"><path d="M1.5 1 L6.5 5 L1.5 9" fill="none" stroke="#8FA060" stroke-width="1.5" stroke-linecap="square"/></svg></a>
     <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
     <nav class="nav" id="main-nav" aria-label="Main">
-      <a href="#work">What I do</a>
+      <a href="#work">What we do</a>
       <a href="#proof">Track record</a>
-      <a href="#about">About</a>
+      <a href="#partners">About us</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -188,15 +201,16 @@ figure{margin:0}
 <!-- ===================== COPY: HERO ===================== -->
 <section id="top" class="hero">
   <div class="wrap">
-    <p class="label">Luke Roberts, commercial advisory</p>
+    <p class="label">Commercial advisory for premium brands</p>
     <h1>Getting consumer brands from launch to shelf, <em>in the markets that matter.</em></h1>
-    <p class="body intro">20+ years building sales, wholesale and distribution for brands in photography, travel and lifestyle. Most brands only need around 15 markets to grow. I help founders work out which ones, find the right partners, and scale without losing control of price or resources.</p>
+    <p class="body intro">We have 40+ years' experience building sales, wholesale and distribution for brands in photography, travel, lifestyle, fashion and luxury. Most brands only need around 15 markets to grow. We help founders work out which ones, find the right partners, and scale without losing control of price or resources.</p>
     <div class="actions">
       <a href="#contact" class="btn btn-primary">Book an intro call</a>
-      <a href="#work" class="btn btn-ghost">How I work</a>
+      <a href="#work" class="btn btn-ghost">How we work</a>
     </div>
   </div>
-  <!-- IMAGES: replace the files in /images, keep the same file names -->
+  <!-- IMAGES: replace the files in /images, keep the same file names.
+       TO DO: swap two of these four for fashion or luxury images from Éanna's brands. -->
   <div class="wrap collage">
     <figure class="img c1"><img src="images/hero-1-main.jpg" alt="Traveller with a sling bag looking out over a fjord" style="object-position:50% 50%" onerror="this.remove()"><figcaption>01 / Main image</figcaption></figure>
     <figure class="img c2"><img src="images/hero-2-side.jpg" alt="Photographer hanging from a rope on a rock face, camera in hand" style="object-position:72% 15%" onerror="this.remove()"><figcaption>02 / Side image, top left</figcaption></figure>
@@ -208,39 +222,44 @@ figure{margin:0}
 <!-- ===================== COPY: BRANDS ===================== -->
 <section class="brands" aria-label="Brands">
   <div class="wrap">
-    <p class="label" style="margin:0">Brands I've built with</p>
+    <p class="label" style="margin:0">Brands we've built with</p>
     <!-- LOGOS: put each brand's logo file in /images/logos with the name below (SVG or PNG with a transparent background).
          Until a file is there, the brand name shows as text instead. -->
     <ul>
+      <!-- Luke's and Éanna's brands alternate. Sony and Leica: add back once Luke's role there is confirmed.
+           Logos go in /images/logos with these names. Until a file is there, the name shows as text. -->
       <li><img src="images/logos/peak-design.svg" alt="Peak Design" style="height:54px" onerror="this.replaceWith(this.alt)"></li>
+      <li><img src="images/logos/orlebar-brown.png" alt="Orlebar Brown" style="height:40px" onerror="this.replaceWith(this.alt)"></li>
       <li><img src="images/logos/vallerret.svg" alt="Vallerret" style="height:30px" onerror="this.replaceWith(this.alt)"></li>
+      <li><img src="images/logos/hugo-boss.png" alt="Hugo Boss" style="height:40px" onerror="this.replaceWith(this.alt)"></li>
       <li><span class="wordmark" aria-label="VIO">VIO</span></li>
+      <li><img src="images/logos/dkny.png" alt="DKNY" style="height:26px" onerror="this.replaceWith(this.alt)"></li>
       <li><img src="images/logos/oshun.svg" alt="Oshun" style="height:17px" onerror="this.replaceWith(this.alt)"></li>
-      <!-- Sony and Leica: add back once Luke's role there is confirmed -->
+      <li class="brand-text"><img src="images/logos/waterford.svg" alt="Waterford" style="height:34px" onerror="this.replaceWith(this.alt)"></li>
     </ul>
   </div>
 </section>
 
-<!-- ===================== COPY: WHAT I DO ===================== -->
+<!-- ===================== COPY: WHAT WE DO ===================== -->
 <section id="work" class="section">
   <div class="wrap">
-    <p class="label">What I do</p>
-    <h2 class="h2">One commercial lead, from first market to full scale. Buy one stage or all three.</h2>
+    <p class="label">What we do</p>
+    <h2 class="h2">We work on every project ourselves, from first market to full scale. Buy one stage or all three.</h2>
     <div class="row" style="margin-top:64px">
       <div class="col stage">
         <p class="num">01</p>
         <h3>Understand</h3>
-        <p class="body">Market intelligence, competitor research and category landscaping. Where the white space is, and where you'll win or won't.</p>
+        <p class="body">Market intelligence, competitor research and category landscaping. Where the white space is, where you'll win or won't, and the KPIs that show what good looks like before you go in.</p>
       </div>
       <div class="col stage">
         <p class="num">02</p>
         <h3>Enter</h3>
-        <p class="body">Choosing the right distributors and retailers, selective distribution agreements, pricing that avoids channel conflict, and the right people in each market talking about your product.</p>
+        <p class="body">Choosing the right distributors and retailers, selective distribution agreements, pricing that avoids channel conflict, and the right people in each market talking about your product. For your own stores, everything from site and negotiation to opening day.</p>
       </div>
       <div class="col stage">
         <p class="num">03</p>
         <h3>Scale</h3>
-        <p class="body">Partner performance and gap analysis, retail development from a single pop-up to flagships and shop-in-shops, and building the sales team to run it.</p>
+        <p class="body">Partner performance and gap analysis, retail development from a single pop-up to flagships and shop-in-shops, P&amp;L and margin reviews so new costs come with new revenue, and building the team to run it.</p>
       </div>
     </div>
   </div>
@@ -257,7 +276,7 @@ figure{margin:0}
       <div class="col">
         <p class="label">Community</p>
         <h2 class="energy">Energy is everything.</h2>
-        <p class="body intro" style="margin-top:28px;max-width:520px">Distribution gets you on shelves. Community gets you bought. I bring the agencies, PR, media, creators and communities that get a brand talked about.</p>
+        <p class="body intro" style="margin-top:28px;max-width:520px">Distribution gets you on shelves. Community gets you bought. We bring the agencies, PR, media, creators and communities that get a brand talked about.</p>
       </div>
     </div>
   </div>
@@ -266,11 +285,11 @@ figure{margin:0}
 <!-- ===================== COPY: TRACK RECORD ===================== -->
 <section id="proof" class="section band">
   <div class="wrap">
-    <div class="row" style="align-items:center">
+    <p class="label">Track record</p>
+    <div class="row case" style="align-items:center">
       <div class="col">
-        <p class="label">Track record</p>
-        <h2 class="h2">Peak Design: from launch to 6,000+ doors in 65 countries.</h2>
-        <p class="body" style="margin-top:24px">15 years building Peak Design's global partnerships, from Sales &amp; Marketing Manager to Head of Global Partnerships &amp; Strategy. I led APAC and EMEA and helped grow the brand to nine-figure revenue.</p>
+        <h3 class="h2">Peak Design: from launch to 6,000+ doors in 65 countries.</h3>
+        <p class="body" style="margin-top:24px">Luke spent 15 years building Peak Design's global partnerships, from Sales &amp; Marketing Manager to Head of Global Partnerships &amp; Strategy. He led APAC and EMEA and helped grow the brand to nine-figure revenue.</p>
         <div class="stats">
           <div><p class="stat-value">65</p><p class="stat-label">countries</p></div>
           <div><p class="stat-value">6,000+</p><p class="stat-label">retail doors</p></div>
@@ -283,6 +302,23 @@ figure{margin:0}
         <figure class="img" style="height:520px"><img src="images/case-peak-design.jpg" style="object-position:left center" alt="Peak Design retail store" onerror="this.remove()"><figcaption>Brand image: Peak Design (permission needed)</figcaption></figure>
       </div>
     </div>
+    <!-- ÉANNA'S CASE STUDY: replace everything in [square brackets] -->
+    <div class="row case" style="align-items:center;flex-direction:row-reverse">
+      <div class="col">
+        <h3 class="h2">[Brand]: from [starting point] to [result].</h3>
+        <p class="body" style="margin-top:24px">Éanna spent [X] years at [Brand], from [first role] to [last role]. He [what he led, which markets, and the result].</p>
+        <div class="stats">
+          <div><p class="stat-value">[X]</p><p class="stat-label">markets</p></div>
+          <div><p class="stat-value">[X]</p><p class="stat-label">wholesale accounts</p></div>
+          <div><p class="stat-value">[X]</p><p class="stat-label">flagships</p></div>
+        </div>
+        <p class="note">Retail, wholesale and franchise roles at Orlebar Brown (Chanel Group, two tenures), DKNY (LVMH), Hugo Boss, G-Star RAW, N.Peal, Fiskars (Waterford, Wedgwood, Royal Copenhagen), Royal Selangor and Bertoni.</p>
+      </div>
+      <div class="col">
+        <!-- IMAGE: add as images/case-eanna.jpg -->
+        <figure class="img" style="height:520px"><img src="images/case-eanna.jpg" alt="[Brand] store or campaign" onerror="this.remove()"><figcaption>Brand image: [Éanna's brand] (permission needed)</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -290,15 +326,21 @@ figure{margin:0}
 <section class="section">
   <div class="wrap">
     <p class="label">What people say</p>
-    <h2 class="h2">From the people who built Peak Design with him.</h2>
+    <h2 class="h2">From the founders and teams we've built brands with.</h2>
     <div class="quotes">
       <blockquote class="quote">
         <p>&ldquo;Luke is, quite simply, one of the most naturally gifted relationship builders I've ever met&hellip; He has an uncanny ability to make people excited about a brand, and more importantly, to make them feel personally invested in its success.&rdquo;</p>
         <footer><strong>Peter Dering</strong>Founder &amp; CEO, Peak Design</footer>
       </blockquote>
+      <!-- Kept for later: David Anhalt's quote about Luke, swapped out so each partner has one quote.
       <blockquote class="quote">
         <p>&ldquo;Luke has a rare instinct for which markets and partners to back, and in what order. Partners and colleagues trust him because he's straight with them and follows through.&rdquo;</p>
         <footer><strong>David Anhalt</strong>CFO, Peak Design</footer>
+      </blockquote>
+      -->
+      <blockquote class="quote">
+        <p>&ldquo;[Quote about Éanna from a founder or exec he has worked with.]&rdquo;</p>
+        <footer><strong>[Name]</strong>[Title, Brand]</footer>
       </blockquote>
     </div>
   </div>
@@ -312,7 +354,7 @@ figure{margin:0}
     <div class="row" style="margin-top:64px;gap:24px">
       <div class="col card">
         <h3>Session</h3>
-        <p class="body">A one-hour consult, with a read-in on your brand beforehand so the hour goes on answers.</p>
+        <p class="body">A one-hour consult with whichever of us knows your category best, with a read-in on your brand beforehand so the hour goes on answers.</p>
       </div>
       <div class="col card">
         <h3>Project</h3>
@@ -326,20 +368,29 @@ figure{margin:0}
   </div>
 </section>
 
-<!-- ===================== COPY: ABOUT ===================== -->
-<section id="about" class="section" style="border-top:1px solid var(--line)">
+<!-- ===================== COPY: ABOUT US ===================== -->
+<section id="partners" class="section" style="border-top:1px solid var(--line)">
   <div class="wrap">
-    <div class="row" style="align-items:center">
-      <div class="col">
-        <figure class="img" style="height:560px"><img src="images/about-luke.jpg" alt="Luke Roberts on a beach with a camera" style="object-position:50% 30%" onerror="this.remove()"><figcaption>Portrait: Luke, natural light</figcaption></figure>
+    <p class="label">About us</p>
+    <h2 class="h2">Who you'll be working with.</h2>
+    <div class="row partners">
+      <div class="col partner">
+        <figure class="img portrait"><img src="images/about-luke.jpg" alt="Luke Roberts on a beach with a camera" style="object-position:50% 30%" onerror="this.remove()"><figcaption>Portrait: Luke, natural light</figcaption></figure>
+        <h3>Luke Roberts</h3>
+        <p class="role">International growth and distribution</p>
+        <p class="body">20+ years on the commercial side of brands people love, building distribution networks, opening new categories and helping young brands grow without giving away the farm. Most recently 15 years at Peak Design, rising to Head of Global Partnerships &amp; Strategy. Before that, he helped VIO grow from launch to $20M.</p>
+        <a class="link" href="https://www.linkedin.com/in/snowcam">LinkedIn</a>
       </div>
-      <div class="col">
-        <p class="label">About</p>
-        <h2 class="h2">I'm Luke. I've spent 20+ years on the commercial side of brands people love.</h2>
-        <p class="body" style="margin-top:24px">From photography and video to travel and lifestyle, my work has been about getting great products into the right hands: building distribution networks, opening new categories and helping young brands grow without giving away the farm. Most recently 15 years at Peak Design; before that, helping VIO grow from launch to $20M.</p>
-        <p class="body" style="margin-top:16px">I'm independent, so I've no stake in which partner you choose, and you get my full attention while your project is in flow. I'll tell you where you'll win and where you won't. Based in Portugal, working across Europe, APAC and North America.</p>
+      <div class="col partner">
+        <!-- IMAGE: add Éanna's portrait as images/partner-eanna.jpg -->
+        <figure class="img portrait"><img src="images/partner-eanna.jpg" alt="Éanna Lynch" style="object-position:50% 30%" onerror="this.remove()"><figcaption>Portrait: Éanna, natural light</figcaption></figure>
+        <h3>Éanna Lynch</h3>
+        <p class="role">Retail, wholesale and operations</p>
+        <p class="body">20+ years leading retail, wholesale and franchise growth for premium and luxury brands, from the first store to international scale. Roles have included Director of Retail &amp; DTC and Head of Retail &amp; Omnichannel, at brands such as Orlebar Brown, DKNY and Hugo Boss. His rule of thumb: if it can be measured, it can be moved.</p>
+        <a class="link" href="https://www.linkedin.com/in/eannalynch">LinkedIn</a>
       </div>
     </div>
+    <p class="body" style="margin-top:56px;max-width:760px">We're independent, so we've no stake in which partner you choose, and you get our full attention while your project is in flow. We'll tell you where you'll win and where you won't. Based in Portugal and Ireland, working across Europe, the UK, the Middle East, APAC and North America.</p>
   </div>
 </section>
 
@@ -371,7 +422,7 @@ figure{margin:0}
 <footer class="site-footer">
   <div class="wrap">
     <span class="logo">Throughline<span class="line" aria-hidden="true" style="left:-12px;right:-18px"></span><svg aria-hidden="true" width="7" height="9" viewBox="0 0 7 9" style="right:-20px;top:calc(50% - 4.5px)"><path d="M1.5 1 L5.5 4.5 L1.5 8" fill="none" stroke="#8FA060" stroke-width="1.5" stroke-linecap="square"/></svg></span>
-    <a href="https://www.linkedin.com/in/snowcam">LinkedIn</a>
+    <span style="display:flex;gap:24px"><a href="https://www.linkedin.com/in/snowcam">Luke on LinkedIn</a><a href="https://www.linkedin.com/in/eannalynch">Éanna on LinkedIn</a></span>
   </div>
 </footer>
 
